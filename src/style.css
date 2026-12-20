@@ -1,0 +1,226 @@
+@import url("https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap");
+*{box-sizing:border-box}html{--bg:#f2f1ec;--fg:#292a32;--accent:#ff75b9;--muted:#e4e2dd;--paper:#fffef8;color-scheme:light}html[data-theme=dark]{--bg:#151519;--fg:#f2f1ec;--accent:#36d698;--muted:#303036;color-scheme:dark}body{margin:0;background:var(--bg);color:var(--fg);font-family:Arial,Helvetica,sans-serif}button,a{font:inherit}button{cursor:pointer;border:0}button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}button:disabled{opacity:.45;cursor:default}a{color:inherit}.nav{position:fixed;z-index:10;top:14px;left:16px;display:flex;gap:3px;align-items:center}.nav button,.extras button,.extras a{background:var(--fg);color:var(--bg);padding:12px 16px;font-size:13px;letter-spacing:1px;text-decoration:none}.nav .active{background:var(--accent);color:#292a32;border-radius:30px}.extras{display:flex;gap:3px}.filters{position:fixed;z-index:9;top:65px;left:64px;display:flex;flex-wrap:wrap;gap:3px}.filters:before{content:'';position:absolute;top:-12px;left:30px;height:12px;border-left:1px solid var(--fg)}.filters button,.section-nav a{background:var(--muted);color:var(--fg);padding:8px 12px;font-size:11px;letter-spacing:1px;text-decoration:none}.filters .selected{background:var(--fg);color:var(--bg);border-radius:20px}em{font-style:normal;color:#d35b94}.work{height:100dvh;overflow:hidden;padding-top:110px}.desktop-machine{height:100%;position:relative;overflow:hidden;margin:0 18px}.rail{position:absolute;height:12px;border:1px solid #777;background:repeating-linear-gradient(90deg,var(--muted) 0 7px,#888 8px,var(--muted) 9px);right:0;z-index:3}.upper{top:110px}.lower{bottom:12px;left:0}.gate{position:absolute;top:34px;width:4px;background:var(--fg);z-index:4;transition:height .12s}.thumb{position:absolute;top:34px;height:76px;padding:0;background:none}.art{height:100%;display:flex;flex-direction:column;justify-content:space-between;padding:8%;color:#fff;overflow:hidden}.art span{font-size:.55em}.art strong{font-size:1em;overflow-wrap:anywhere}.art i{font-size:2em;font-style:normal;align-self:center}.thumb .art,.mini .art,.mobile-strip .art,.mobile-queue .art{font-size:5px}.thumb img,.mini img,.mobile-strip img,.mobile-queue img{width:100%;height:100%;object-fit:cover}.card{height:100%;background:var(--paper);color:#292a32;padding:6px;display:flex;flex-direction:column;cursor:pointer}.card>.art,.card>img{flex:1;min-height:0;width:100%;object-fit:cover}.synopsis{font-size:11px;padding:8px 2px 4px}.links{display:flex;justify-content:space-between;font-size:11px;padding:3px 2px}.links span{color:#777}.landed,.fall{position:absolute;bottom:24px}.fall{z-index:2}.crane{position:absolute;z-index:5}.rope{width:2px;background:var(--fg);margin:auto}.mini{height:76px;border-top:4px solid var(--fg)}.speed{position:absolute;bottom:0;right:0;font-size:9px}.intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center}.info{padding:110px 4vw 60px}.section-nav{display:flex;gap:3px;flex-wrap:wrap;position:sticky;top:65px;background:var(--bg);z-index:5;padding:5px 0}.info section{min-height:70vh;padding:40px 0;scroll-margin-top:115px;border-bottom:1px solid var(--muted)}.section-label{font-size:14px;letter-spacing:4px}.info h1{font-size:clamp(38px,6.5vw,100px);line-height:1.02;letter-spacing:-.05em;max-width:1200px;margin:35px 0}.info p{font-size:clamp(17px,2vw,25px);max-width:750px;line-height:1.5}.mobile-machine{height:100%;display:flex;flex-direction:column;position:relative;overflow:hidden}.mobile-strip{display:flex;gap:2px;overflow:hidden;height:54px;flex-shrink:0;border-bottom:3px double var(--fg);padding-left:32px}.mobile-strip button{flex:0 0 33px;padding:0;height:48px}.mobile-card{flex:1;min-height:0;transition:transform .43s ease-in;display:flex;padding:12px 0 0}.mobile-card .card{width:100%;padding:8px}.mobile-card .synopsis,.mobile-card .links{font-size:14px}.mobile-card.dropping{transform:translateY(110%)}.lever{height:5px;background:var(--muted);display:flex;justify-content:space-between;flex-shrink:0}.lever i{background:var(--accent);height:100%}.lever.open{transform:scaleX(.1)}.mobile-queue{position:absolute;top:4px;left:0;z-index:4}.mobile-queue>div{position:absolute;width:30px;height:42px;border-left:5px solid var(--fg);animation:pull .4s ease-out}@keyframes pull{from{transform:translateX(-40px)}to{transform:translateX(0)}}@media(max-width:699px){html,body{scrollbar-width:none}::-webkit-scrollbar{display:none}.nav{top:auto;bottom:calc(8px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);flex-direction:row;white-space:nowrap}.nav button:first-child{order:3}.nav button{padding:13px 18px}.work{padding:8px 0 calc(60px + env(safe-area-inset-bottom))}.popover{position:fixed;z-index:12;bottom:calc(60px + env(safe-area-inset-bottom));left:8px;right:8px;background:var(--muted);padding:10px;border-radius:10px;box-shadow:0 0 0 1px #7775}.popover .filters{position:static;gap:3px;margin-bottom:8px}.popover .filters:before{display:none}.popover .filters button{background:var(--bg);font-size:10px}.popover .filters .selected{background:var(--fg);color:var(--bg)}.extras{flex-wrap:wrap}.extras button,.extras a{font-size:10px;padding:9px}.info{padding:12px 18px 85px}.section-nav{top:0}.section-nav a{font-size:9px;padding:7px}.info section{scroll-margin-top:75px;min-height:65vh}.info h1{font-size:42px}.info p{font-size:18px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+.filter-lift{position:absolute;z-index:6}.filter-lift>.art{font-size:5px}.filter-lift>img{width:100%;height:100%;object-fit:cover}.lift-rope{position:absolute;bottom:100%;left:50%;width:2px;background:var(--fg)}.desktop-machine .landed .synopsis{font-size:clamp(12px,1.1vw,17px)}.desktop-machine .landed .links{font-size:clamp(12px,1vw,16px)}.fall>.art{font-size:5px}
+
+/* Desktop crane lines share a background layer extending to the viewport top. */
+@media(min-width:700px){.desktop-machine{overflow:visible;isolation:isolate;clip-path:inset(-110px 0 0 0)}.crane-lines{position:absolute;inset:-110px 0 0;z-index:0;pointer-events:none}.machine-rope{position:absolute;top:0;width:2px;background:var(--fg);transform:translateX(-50%)}.desktop-machine .thumb,.desktop-machine .landed{z-index:1}.desktop-machine .gate{top:auto;bottom:calc(100% - 110px);width:7px;transition:height .12s}.desktop-machine .crane,.desktop-machine .filter-lift{z-index:5}}
+
+/* Fixed INFO navigation and consistent pink active navigation. */
+.nav .active{background:#ff75b9;color:#292a32}
+@media(min-width:700px){.info{padding-top:120px}.info .section-nav{position:fixed;top:65px;left:140px;right:16px;z-index:9;padding:0 0 5px;background:var(--bg)}.info .section-nav:before{content:'';position:absolute;top:-12px;left:34px;height:12px;border-left:1px solid var(--fg)}.info section{scroll-margin-top:120px}}
+@media(max-width:699px){.info{padding-top:72px}.info .section-nav{position:fixed;top:0;left:0;right:0;padding:8px 12px;z-index:9}.info section{scroll-margin-top:85px}}
+
+/* Scroll-aware INFO navigation in both themes. */
+.section-nav a.active{background:#ff75b9;color:#292a32;border-radius:24px}
+.section-nav a.active em{color:#292a32}
+.info section:last-child{min-height:calc(100dvh - 180px)}
+@media(max-width:699px){.info section:last-child{min-height:calc(100dvh - 170px)}}
+
+/* Full viewport INFO panels, separated by visible mechanical connections. */
+.info{--info-top:120px;--info-bottom:0px;padding:var(--info-top) 0 var(--info-bottom)}
+.info section,.info section:last-child{min-height:calc(100dvh - var(--info-top) - var(--info-bottom));scroll-margin-top:var(--info-top);padding:clamp(24px,5vh,64px) 4vw;border:0;background:var(--bg);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+
+
+@media(max-width:699px){.info{--info-top:85px;--info-bottom:calc(65px + env(safe-area-inset-bottom));padding:var(--info-top) 0 var(--info-bottom)}.info section,.info section:last-child{padding:24px 18px}}
+
+/* INFO only: connectors are transitions, never snap destinations. */
+html.info-snap{scroll-snap-type:y mandatory;scroll-behavior:smooth}
+.info section{scroll-snap-align:start;scroll-snap-stop:always}
+@media(prefers-reduced-motion:reduce){html.info-snap{scroll-behavior:auto}}
+
+/* Scroll-driven gear assemblies with cables anchored to adjacent panels. */
+.gear-connector{height:clamp(110px,19vh,180px);background:var(--muted);position:relative;display:flex;justify-content:space-around;align-items:stretch;pointer-events:none;scroll-snap-align:none;color:var(--fg);--gear-angle:0deg;--reverse-angle:11.25deg}
+.gear-station{position:relative;width:30%;height:100%;display:flex;justify-content:center}
+.gear-station svg{height:100%;width:auto;max-width:100%;overflow:visible;display:block}
+.gear-wheel{transform:rotate(var(--gear-angle));transform-origin:0 0}.gear-wheel.reverse{transform:rotate(var(--reverse-angle))}
+@media(max-width:699px){.gear-connector{height:100px}.gear-station{width:32%}}
+/* First panel is suspended from a compact mechanism within its snap area. */
+.info #section0{position:relative;padding-top:calc(clamp(24px,5vh,64px) + clamp(85px,15vh,140px))}
+.info .gear-top{position:absolute;top:0;left:0;width:100%;height:clamp(85px,15vh,140px);background:transparent}
+.gear-station svg{overflow:hidden}
+@media(max-width:699px){.info #section0{padding-top:115px}.info .gear-top{height:90px}}
+
+/* Monochrome engineering sketches: no filled surfaces or metallic gradients. */
+.gear-connector{background:transparent}
+.gear-station svg{width:100%;max-width:240px;height:100%;overflow:visible}
+
+/* Individual suspended INFO panels; inset border preserves snap geometry. */
+.info section,.info section:last-child{box-shadow:inset 0 0 0 1px var(--fg)}
+.gear-station svg{max-width:100%;width:100%;height:100%;overflow:visible}
+
+/* Rounded panel frames; the first suspension sits above its frame. */
+.info section,.info section:last-child{border-radius:12px}
+.info #section0{--suspension-height:clamp(85px,15vh,140px);box-shadow:none;isolation:isolate}
+.info #section0::before{content:'';position:absolute;inset:var(--suspension-height) 0 0;border:1px solid var(--fg);border-radius:12px;pointer-events:none;z-index:-1}
+.info .gear-top{height:var(--suspension-height);overflow:visible}
+@media(max-width:699px){.info #section0{--suspension-height:90px}}
+
+/* Keep only individual navigation buttons opaque; suspension cables show through gaps. */
+.info .section-nav{background:transparent;padding-bottom:0;pointer-events:none}
+.info .section-nav a{pointer-events:auto}
+.nav,.extras{background:transparent}
+@media(min-width:700px){.info .section-nav{right:auto;width:max-content;max-width:calc(100% - 156px)}}
+
+/* Larger gear assemblies: preserve cable anchors and panel clearance. */
+@media(min-width:700px){.gear-connector{height:clamp(165px,28.5vh,270px)}.info #section0{--suspension-height:clamp(127.5px,22.5vh,210px);padding-top:calc(clamp(24px,5vh,64px) + var(--suspension-height))}}
+
+/* Double only the first desktop suspension, keeping cables and gears scaled together. */
+@media(min-width:700px){.info #section0{--suspension-height:clamp(255px,45vh,420px);padding-top:calc(clamp(24px,5vh,64px) + var(--suspension-height))}}
+
+/* Desktop INFO: align the first panel frame 5px below the 30px sub-navigation. */
+@media(min-width:700px){
+ .info{--info-top:100px}
+ .info .section-nav a{line-height:14px}
+ .info #section0{padding-top:clamp(24px,5vh,64px)}
+ .info #section0::before{inset:0}
+ .info #section0 .gear-top{top:auto;bottom:100%}
+}
+
+/* Compact desktop INFO content while retaining full-height snap panels. */
+@media(min-width:700px){
+ .info section,.info section:last-child,.info #section0{padding:24px 2.5vw;justify-content:flex-start}
+ .info h1{margin:18px 0 16px}
+ .info p{margin:0 0 12px}
+}
+/* Moving tread and end rollers share the conveyor simulation clock. */
+.rail.mechanical-belt{background:none;border:0;color:var(--fg);overflow:hidden;pointer-events:none}.mechanical-belt svg{display:block}.utility-controls{position:fixed;top:14px;right:16px;z-index:11;display:flex;gap:4px}.utility-controls button{width:39px;height:39px;display:grid;place-items:center;background:var(--fg);color:var(--bg);border-radius:50%;padding:0}.utility-controls button:hover{background:#ff75b9;color:#292a32}.nav .extras{flex-wrap:wrap}.nav{max-width:calc(100% - 115px)}
+@media(max-width:699px){.utility-controls{top:auto;bottom:calc(66px + env(safe-area-inset-bottom));right:8px}.utility-controls button{width:32px;height:32px}.popover{bottom:calc(104px + env(safe-area-inset-bottom))}.nav{max-width:none}}
+
+/* Social navigation: pink pill buttons in both themes. */
+.extras a{background:#ff75b9;color:#292a32;border-radius:30px}
+
+/* Anchor desktop utility icons to the full viewport, independent of scrollbar width. */
+@media(min-width:700px){
+ .utility-controls{left:calc(100vw - 122px);right:auto;width:82px;gap:4px}
+ .utility-controls button{flex:0 0 39px}
+ .nav{max-width:calc(100vw - 145px)}
+}
+
+/* Desktop nameplate: preserve existing icon coordinates. */
+.utility-name{display:none}
+@media(min-width:700px){.utility-name{display:block;position:absolute;right:calc(100% + 12px);top:50%;transform:translateY(-50%);white-space:nowrap;color:var(--fg);font-size:13px;font-weight:700;letter-spacing:1px;pointer-events:none}.nav{max-width:calc(100vw - 340px)}}
+@media(min-width:700px) and (max-width:1050px){.utility-name{font-size:11px;letter-spacing:.3px}.nav{max-width:calc(100vw - 290px)}}
+
+/* Pixel-grid desktop nameplate only. */
+@media(min-width:700px){.utility-name{font-family:"Bitcount Grid Double",monospace;font-weight:700;letter-spacing:0;font-size:16px}}
+@media(min-width:700px) and (max-width:1050px){.utility-name{font-size:12px}}
+
+/* Opaque desktop nameplate masks gears and cables behind the text. */
+@media(min-width:700px){.utility-name{background:var(--fg);color:var(--bg);border-radius:999px;padding:0 14px;height:39px;display:flex;align-items:center;box-sizing:border-box}.nav{max-width:calc(100vw - 368px)}}
+@media(min-width:700px) and (max-width:1050px){.utility-name{padding:0 10px}.nav{max-width:calc(100vw - 310px)}}
+
+/* Mobile: reserve breathing room above thumbnails and align panels to measured navigation. */
+@media(max-width:699px){
+ .work{padding-top:calc(20px + env(safe-area-inset-top));}
+ .info{--info-top:var(--mobile-info-top,85px);}
+ .info .section-nav{top:env(safe-area-inset-top);}
+ .info #section0{padding:24px 18px;justify-content:flex-start;}
+ .info #section0::before{inset:0;}
+ .info #section0 .gear-top{top:auto;bottom:100%;}
+ .info section,.info section:last-child{justify-content:flex-start;}
+}
+
+/* Mobile release area: three thumbnail pitches, with the rail starting after it. */
+@media(max-width:699px){
+ .mobile-machine{--mobile-thumb-width:33px;--mobile-thumb-gap:2px;--mobile-drop-zone:calc(3 * (var(--mobile-thumb-width) + var(--mobile-thumb-gap)));}
+ .mobile-strip{margin-left:var(--mobile-drop-zone);padding-left:0;gap:var(--mobile-thumb-gap);overflow-x:auto;overflow-y:hidden;scrollbar-width:none;}
+ .mobile-strip::-webkit-scrollbar{display:none;}
+ .mobile-strip button{flex-basis:var(--mobile-thumb-width);}
+}
+.mobile-queue{pointer-events:none;overflow:visible;}
+.mobile-queue>.mobile-crane-card{width:33px;height:48px;border:0;animation:none;transition:top .3s ease;overflow:visible;}
+.mobile-crane-handle{position:absolute;top:20px;width:100vw;height:5px;background:var(--fg);z-index:-1;}
+.mobile-crane-card[data-moving=false] .mobile-crane-handle{display:none;}
+
+/* Rounded project cards and artwork, including moving thumbnails. */
+.card{border-radius:12px;overflow:hidden}
+.card>.art,.card>img{border-radius:8px}
+.thumb,.mini,.filter-lift,.mobile-strip button,.mobile-crane-card>.art,.mobile-crane-card>img{border-radius:5px}
+.thumb,.mini,.filter-lift,.mobile-strip button{overflow:hidden}
+.thumb>.art,.thumb>img,.mini>.art,.mini>img,.mobile-strip button>.art,.mobile-strip button>img{border-radius:inherit}
+@media(max-width:699px){
+ .mobile-strip{position:relative;display:block;overflow:hidden;touch-action:pan-y}
+ .mobile-strip button{position:absolute;left:0;top:0;width:33px;height:48px;will-change:transform}
+}
+
+/* Mobile card history and compact shared bottom controls. */
+@media(max-width:699px){
+ .mobile-card-tools{height:30px;flex-shrink:0;display:flex;justify-content:flex-end;align-items:center;padding:0 8px;z-index:5;pointer-events:none}
+ .mobile-card-tools button{pointer-events:auto;background:var(--fg);color:var(--bg);border-radius:999px;padding:6px 10px;font-size:10px;letter-spacing:.5px}
+ .mobile-card-tools button:disabled{opacity:.45}
+ .mobile-card{padding-top:2px}
+ .nav{gap:3px;width:max-content;max-width:calc(100vw - 12px)}
+ .nav>button{padding:12px clamp(8px,3vw,18px)}
+ .nav .utility-controls{position:static;order:4;display:flex;align-items:center;gap:3px;margin-left:3px}
+ .nav .utility-controls button{order:initial;padding:0;width:32px;height:32px;flex:0 0 32px}
+ .popover{bottom:calc(60px + env(safe-area-inset-bottom))}
+}
+
+.mobile-card-tools button{width:28px;height:28px;padding:0;display:grid;place-items:center;border-radius:50%}
+
+@media(max-width:699px){
+ .nav .mobile-previous-slot{order:-1;display:flex;align-items:center;flex:0 0 32px}
+ .nav .mobile-previous-slot button{order:initial;width:32px;height:32px;padding:0;display:grid;place-items:center;border-radius:50%;letter-spacing:0}
+ .nav>button{padding-inline:clamp(6px,2.5vw,16px)}
+ .mobile-card{padding-top:2px}
+}
+
+/* Mobile double trapdoor: fixed outer hinges, meeting at the centre. */
+@media(max-width:699px){
+ .mobile-machine{overflow:visible}
+ .lever,.lever.open{position:relative;z-index:3;background:none;transform:none;height:5px;overflow:visible}
+ .lever-panel{position:absolute;top:0;width:50%;height:100%;background:var(--muted);display:flex;transition:transform .18s ease-in-out;will-change:transform}
+ .lever-panel.left{left:0;transform-origin:left center;justify-content:flex-start}
+ .lever-panel.right{right:0;transform-origin:right center;justify-content:flex-end}
+ .lever-panel i{display:block;height:100%;background:var(--accent)}
+ .lever.open .left{transform:rotate(88deg)}
+ .lever.open .right{transform:rotate(-88deg)}
+ .mobile-card.dropping{animation:mobile-trap-fall .52s ease-in both;transition:none}
+ .mobile-card.entering{animation:mobile-trap-arrive .48s ease-out both;transition:none}
+ @keyframes mobile-trap-fall{0%,25%{transform:translateY(0);opacity:1}85%{opacity:1}100%{transform:translateY(110%);opacity:0}}
+ @keyframes mobile-trap-arrive{0%,38%{transform:translateY(-105%);opacity:0}39%{opacity:1}100%{transform:translateY(0);opacity:1}}
+}
+
+/* Mobile navigation: identical geometry on WORK and INFO. */
+@media(max-width:699px){
+ .nav{position:fixed;top:auto;bottom:calc(8px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:max-content;gap:3px;align-items:center;}
+ .nav>button{box-sizing:border-box;flex:0 0 54px;width:54px;height:36px;padding:0;display:grid;place-items:center;}
+ .nav>button:first-child{flex-basis:32px;width:32px;}
+ .nav .mobile-previous-slot{flex:0 0 32px;width:32px;height:32px;}
+ .nav .utility-controls{flex:0 0 67px;width:67px;}
+}
+
+/* Fix 46: personal introduction and portrait platform */
+.info #section0 .about-layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:center;gap:3vw;width:100%;flex:1;min-height:0;position:relative}
+.info .about-copy{position:relative;z-index:1;max-width:760px;padding:12px 0 24px}
+.info .about-eyebrow,.info .about-meta{font-size:clamp(10px,1vw,14px);letter-spacing:.14em;font-weight:600}
+.info .about-meta{margin-top:24px;line-height:1.6}.info .about-meta span{color:var(--accent)}
+.info .about-copy h1{font-size:clamp(40px,5.1vw,84px);line-height:1.02;margin:12px 0 20px;letter-spacing:-.055em}
+.info .about-copy p{font-size:clamp(15px,1.35vw,21px);line-height:1.55;margin:0 0 14px;max-width:650px}
+.info .about-copy .about-lead{font-weight:600;font-size:clamp(17px,1.7vw,26px)}
+.info .about-portrait{margin:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;align-self:end;width:100%;min-width:0;position:relative}
+.info .about-portrait img{display:block;width:auto;max-width:100%;height:clamp(220px,calc(100dvh - 205px),690px);object-fit:contain;object-position:center bottom;position:relative;z-index:1;margin-bottom:-1px}
+.info .about-platform{width:90%;height:9px;border:1px solid var(--fg);border-radius:2px;background:var(--bg);position:relative;flex:none}
+.info .about-platform:after{content:'';position:absolute;left:3%;right:3%;top:3px;border-top:1px solid var(--fg)}
+@media(max-width:699px){.info #section0 .about-layout{grid-template-columns:1fr;gap:12px}.info .about-copy{padding:8px 0 0}.info .about-copy h1{font-size:clamp(36px,9vw,52px);margin:8px 0 12px}.info .about-copy p{font-size:15px;line-height:1.45;margin-bottom:10px}.info .about-meta{margin-top:12px}.info .about-portrait img{height:clamp(220px,38dvh,360px)}.info .about-platform{width:75%}}
+/* One persistent, non-interactive portrait above the full-width INFO panels. */
+.info #section0 .about-layout{display:block;flex:0 1 auto;width:100%}
+.info .about-copy,.info .info-copy{max-width:min(760px,60vw)}
+.info-portrait-overlay{position:fixed;z-index:6;right:5vw;bottom:calc(var(--info-bottom) + 5vh);width:32vw;pointer-events:none;user-select:none}
+.info-portrait-overlay .about-portrait img{height:min(65dvh,650px);max-width:100%}
+.info-portrait-overlay .about-platform{height:16px;border-radius:50%;background:var(--muted)}
+.skill-grid{display:flex;flex-wrap:wrap;gap:12px}.skill-grid>div{border:1px solid var(--fg);border-radius:8px;padding:14px;display:flex;flex-direction:column;gap:8px}.experience-entry{display:flex;gap:16px;align-items:flex-start}.company-icon{border:1px solid var(--fg);border-radius:50%;width:48px;height:48px;display:grid;place-items:center;flex:none;font-weight:bold}.experience-entry p{font-size:clamp(14px,1.3vw,19px);margin:8px 0}
+@media(max-width:699px){.info-portrait-overlay{right:5vw;bottom:calc(var(--info-bottom) + 12px);width:28vw}.info-portrait-overlay .about-portrait img{height:auto;max-height:24dvh}.info .about-copy,.info .info-copy{max-width:100%}.info section,.info section:last-child{padding-bottom:calc(24dvh + 40px)}}
+/* Fix 49: page-specific avatar and persistent animated sprite. */
+.utility-avatar{position:relative;display:block;width:39px;height:39px;flex:0 0 39px;border-radius:50%;overflow:hidden;border:1px solid var(--fg);box-sizing:border-box;pointer-events:none}
+.utility-avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 250ms ease}
+.utility-avatar img.visible{opacity:1}.utility-avatar img.pixel,.info-portrait-overlay img{image-rendering:pixelated}
+@media(min-width:700px){.utility-controls{width:auto;left:auto;right:16px;align-items:center}}
+.info-portrait-overlay .about-platform{width:65%;height:35px;border-radius:8px 8px 12px 12px;background:var(--bg);overflow:hidden}
+.info-portrait-overlay .about-platform:after{top:5px;left:0;right:0}
+.podium-gears{display:flex;justify-content:center;align-items:center;gap:0;height:100%;padding-top:6px}
+.podium-gear{width:28px;height:28px;animation:podium-spin 5s linear infinite}.podium-gear:nth-child(2){animation-direction:reverse}
+@keyframes podium-spin{to{transform:rotate(360deg)}}
+@media(max-width:699px){.nav .utility-controls{flex:0 0 99px;width:99px}.utility-avatar{width:29px;height:29px;flex-basis:29px}.info-portrait-overlay .about-platform{width:95%;height:23px}.podium-gear{width:18px;height:18px}.info-portrait-overlay .about-portrait img{width:auto;max-width:100%}}
+@media(max-width:350px){.nav>button{width:45px;flex-basis:45px}.nav>button:first-child{width:28px;flex-basis:28px}.nav .mobile-previous-slot{width:28px;flex-basis:28px}}
