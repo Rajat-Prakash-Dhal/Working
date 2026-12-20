@@ -332,3 +332,77 @@ html[data-theme=dark] {
   .work .mobile-card .card {border-radius: 15px}
   .work .mobile-card .card>.art,.work .mobile-card .card>img {border-radius: 10px}
 }
+
+/* Fix 51: softer, more pronounced curves on every project card.
+   Keep the glass contours and artwork aligned without changing belt geometry. */
+.work {
+  --card-radius: 26px;
+  --art-radius: 20px;
+  --thumbnail-radius: 9px;
+}
+.work .card {
+  border-radius: var(--card-radius);
+}
+.work .card > .art,
+.work .card > img {
+  border-radius: var(--art-radius);
+}
+.work :is(.thumb,.mini,.mobile-strip button,.mobile-crane-card,.filter-lift),
+.work :is(.thumb,.mini,.mobile-strip button,.mobile-crane-card,.filter-lift)::after,
+.work .mobile-crane-card > :is(.art,img),
+.work .filter-lift > :is(.art,img) {
+  border-radius: var(--thumbnail-radius);
+}
+.work .filter-lift:has(> .card),
+.work .filter-lift:has(> .card)::after {
+  border-radius: var(--card-radius);
+}
+@media (max-width:699px) {
+  .work {
+    --card-radius: 32px;
+    --art-radius: 24px;
+  }
+  .work .mobile-card .card {border-radius: var(--card-radius)}
+  .work .mobile-card .card > :is(.art,img) {border-radius: var(--art-radius)}
+}
+
+/* Fix 52: extra-rounded, continuous glass contours.
+   Standard rounded corners remain the fallback in older browsers. */
+.work {
+  --card-radius: 42px;
+  --art-radius: 36px;
+  --thumbnail-radius: 13px;
+}
+.work .card::after {
+  background: linear-gradient(145deg,rgba(255,255,255,.25),transparent 30%,transparent 80%,rgba(255,255,255,.10));
+  box-shadow: inset 0 1.5px 1px var(--glass-rim),
+              inset 1px 0 1px var(--glass-edge),
+              inset 0 -1px 2px var(--glass-edge);
+}
+@media (max-width:699px) {
+  .work {
+    --card-radius: 54px;
+    --art-radius: 46px;
+    --thumbnail-radius: 13px;
+  }
+}
+@supports (corner-shape: squircle) {
+  .work {
+    --card-radius: 52px;
+    --art-radius: 46px;
+    --thumbnail-radius: 16px;
+  }
+  .work :is(.card,.thumb,.mini,.mobile-strip button,.mobile-crane-card,.filter-lift),
+  .work .card > :is(.art,img),
+  .work :is(.thumb,.mini,.mobile-strip button,.mobile-crane-card,.filter-lift) > :is(.art,img),
+  .work :is(.thumb,.mini,.mobile-strip button,.mobile-crane-card,.filter-lift)::after {
+    corner-shape: squircle;
+  }
+  .work .card::after {corner-shape: squircle}
+  @media (max-width:699px) {
+    .work {
+      --card-radius: 64px;
+      --art-radius: 56px;
+    }
+  }
+}
