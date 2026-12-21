@@ -406,3 +406,26 @@ html[data-theme=dark] {
     }
   }
 }
+
+/* Preserve the complete Pulse analytics poster on every conveyor card. */
+.work img[src="/projects/pulse.webp"] {object-fit:contain;background:#03141a}
+
+/* Fix 56: editorial, centered project captions with a stable two-line area. */
+.work .card .synopsis {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  min-height: calc(2.7em + 12px);
+  padding: 6px 12px;
+  font-family: "Avenir Next", Avenir, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: clamp(12px, 1.05vw, 15px);
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: 0.005em;
+  text-align: center;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+@media (max-width:699px) {
+  .work .card .synopsis {font-size: 14px; padding-inline: 14px}
+}
